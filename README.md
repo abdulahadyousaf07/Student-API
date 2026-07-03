@@ -1,8 +1,7 @@
-# 🎓 Student Management API
+# Student Management API
 
 A simple RESTful API built with **FastAPI** that demonstrates the fundamentals of backend development, including creating API endpoints, handling requests, validating data with **Pydantic**, and performing CRUD operations using an in-memory data store.
 
-> **Note:** This project was built as part of my backend development learning journey and is included in my GitHub portfolio.
 
 ---
 
@@ -17,7 +16,7 @@ A simple RESTful API built with **FastAPI** that demonstrates the fundamentals o
 
 ---
 
-## 🛠️ Tech Stack
+# Tech Stack
 
 * Python
 * FastAPI
@@ -26,7 +25,7 @@ A simple RESTful API built with **FastAPI** that demonstrates the fundamentals o
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 .
@@ -36,7 +35,7 @@ A simple RESTful API built with **FastAPI** that demonstrates the fundamentals o
 
 ---
 
-## 📦 Installation
+# Installation
 
 1. Clone the repository:
 
